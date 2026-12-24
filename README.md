@@ -4,6 +4,13 @@
 
 由 [JBuildWeb](https://jbuildweb.com) 开源维护，MIT 协议。
 
+## 直接下载安装
+
+- **[点击下载插件安装包 vibepay-for-woocommerce.zip](https://github.com/jbuildweb-services/vibepay-for-woocommerce/releases/latest/download/vibepay-for-woocommerce.zip)**（最新版固定链接）
+- 或前往 Releases 页面下载：https://github.com/jbuildweb-services/vibepay-for-woocommerce/releases
+
+下载后在 WordPress 后台「**插件 → 安装插件 → 上传插件**」选择这个 zip 直接安装启用即可（无需解压，文件夹名已是干净的 `vibepay-for-woocommerce`）。
+
 ---
 
 ## 这是什么

@@ -1,5 +1,12 @@
 # VibePay for WooCommerce — Alipay Vibe Pay DIRECT (buyout) gateway
 
+
+## Download & Install
+
+- **[Download vibepay-for-woocommerce.zip](https://github.com/jbuildweb-services/vibepay-for-woocommerce/releases/latest/download/vibepay-for-woocommerce.zip)** (latest release asset)
+- Releases page: https://github.com/jbuildweb-services/vibepay-for-woocommerce/releases
+
+In WordPress admin go to **Plugins → Add New → Upload Plugin**, choose the downloaded `.zip` file (no need to unzip) and activate.
 Collect your **first CNY payment** on a WooCommerce store **without a business license** — via Alipay's *Jike Shou* (即刻收, Vibe Pay DIRECT), Alipay's official collection product for individual creators and one-person companies (OPC).
 
 Open-sourced and maintained by [JBuildWeb](https://jbuildweb.com). MIT licensed.
